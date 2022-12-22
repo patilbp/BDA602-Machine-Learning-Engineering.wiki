@@ -2,7 +2,7 @@
 
 # Baseball Game : Win Prediction Analysis
 
-## Problem Statement
+## Project: Problem Statement
 The primary objective of this project is to predict if a given baseball game can win or not, using baseball game statistics and its features and build a machine learning model for the '`home team wins`' predictor.
 
 ## Project: Details
