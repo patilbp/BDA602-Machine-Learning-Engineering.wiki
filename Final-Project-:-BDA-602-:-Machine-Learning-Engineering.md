@@ -25,4 +25,4 @@ The primary objective of this project is to predict if a given baseball game can
 * Python
 * Docker
 
-_* Next: [Features]_(https://github.com/patilbp/BDA602-Machine-Learning-Engineering/wiki/Data-Source)
+_* Next: [Features](https://github.com/patilbp/BDA602-Machine-Learning-Engineering/wiki/Data-Source)_
